@@ -52,36 +52,36 @@ ENABLE_INSURANCE_MAIL = 1
 MEDICINES = [
     {
         "name": "盐酸沙格雷酯片",
-        "purchases": [78,20],
+        "purchases": [78,20,60],
         "usage": "每日3次，一次1片",
         "manufacturer": "远大医药",
         "note": ""
     },
     {
         "name": "阿司匹林肠溶片",
-        "purchases": [80,8],
+        "purchases": [80,8,60],
         "usage": "每日1次，一次1片",
         "manufacturer": "石药集团欧意药业",
         "note": "刺激胃部，导致咳嗽，备点胃药"
     },
     {
         "name": "阿托伐汀钙片",
-        "purchases": [75,8],
+        "purchases": [75,8,60],
         "usage": "每日1次，一次1片",
         "manufacturer": "齐鲁制药",
         "note": ""
     },
     {
         "name": "阿卡波糖片",
-        "purchases": [70,15,10],
+        "purchases": [70,15,10,60],
         "usage": "每日3次，一次1片",
         "manufacturer": "拜耳医药",
         "note": "饭前吃"
     },
     {
         "name": "盐酸二甲双胍片",
-        "purchases": [70,14],
-        "usage": "每日1次，一次1片",
+        "purchases": [70,14,60],
+        "usage": "每日2次，一次1片",
         "manufacturer": "华北制药",
         "note": ""
     },
