@@ -101,7 +101,7 @@ MEDICINES = [
     },
     {
         "name": "奥美拉唑肠溶胶囊",
-        "purchases": [56,30,16],
+        "purchases": [56,30,16,20],
         "usage": "每日1次，一次1片",
         "manufacturer": "山东罗欣药业",
         "note": "胃药，饭前吃"
