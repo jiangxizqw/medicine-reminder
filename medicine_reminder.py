@@ -32,7 +32,7 @@ from datetime import datetime, date
 RECORD_DATE = "2026-08-12"
 
 # ⚠️ 提醒阈值：剩余天数小于此值时标红提醒
-ALERT_THRESHOLD = 10
+ALERT_THRESHOLD = 5
 
 # 📧 邮件发送模式
 # 1 = 只有药品不足时才发送药品清单邮件
@@ -87,14 +87,14 @@ MEDICINES = [
     },
     {
         "name": "硝苯地平控释片",
-        "purchases": [60,30,18],
+        "purchases": [60,30,18,54],
         "usage": "每日1次，一次1片",
         "manufacturer": "合肥立方",
         "note": ""
     },
     {
         "name": "沙库巴曲缬沙坦钠片",
-        "purchases": [36,30,30,50],
+        "purchases": [36,30,30,50,16],
         "usage": "每日1次，一次1片",
         "manufacturer": "NOVARTIS",
         "note": ""
